@@ -22,7 +22,7 @@ desde otra terminal.
 El comando curl debe ser similar a este:
 
 ```bash
-curl -v http://localhost:8080/
+curl -v http://localhost:8000/
 ```
 
 Fíjate que estamos usando el flag -v para que curl muestre información detallada de la petición.
@@ -46,7 +46,7 @@ de la ruta y query string de la petición. Por ejemplo para esta petición en
 curl:
 
 ```bash
-curl http://localhost:8080/proyecto/web-uno?autor=luis
+curl http://localhost:8000/proyecto/web-uno?autor=luis
 ```
 
 El servidor debería dar como respuesta:
@@ -71,7 +71,7 @@ En caso de que el usuario solicite una ruta distinta el servidor debe regresar u
 no hemos visto como regresar errores HTTP, puedes regresar un documento HTML con un mensaje de error.
 
 Si tu servidor esta funcionando correctamente, al solicitar la ruta `/` con curl deberías ver el contenido.
-También puedes abrir un navegador y poner la dirección `http://localhost:8080` en la barra de direcciones.
+También puedes abrir un navegador y poner la dirección `http://localhost:8000` en la barra de direcciones.
 
 Si llegaste hasta aquí haz un commit con el mensaje "Home Page".
 
